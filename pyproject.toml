@@ -1,7 +1,7 @@
 [project]
 name = "github-research-agent"
 version = "0.1.0"
-description = "Add your description here"
+description = "Tool-calling AI agent that researches GitHub Trending repositories daily and writes a PDF report on their business potential"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
